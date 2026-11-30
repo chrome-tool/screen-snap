@@ -7,7 +7,6 @@
   "permissions": [
     "tabCapture",
     "desktopCapture",
-    "downloads",
     "offscreen",
     "storage",
     "contextMenus"
